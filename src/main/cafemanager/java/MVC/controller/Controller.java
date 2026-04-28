@@ -28,13 +28,12 @@ public final class Controller implements ActionListener{
     }
 
     public void run(){
-        viewCommandes.setProduits(modelProduits.getList());
-
         viewProduits.displayProduits(modelProduits.getList());
-        viewProduits.run();
 
+        viewCommandes.setProduits(modelProduits.getList());
         viewCommandes.displayCommandes(modelCommandes.getList());
-        viewCommandes.run();
+
+        viewProduits.run();
     }
 
     @Override

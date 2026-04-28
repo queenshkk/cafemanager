@@ -8,7 +8,7 @@ import java.util.ArrayList;
 
 public class DAOCommandes implements  DataAccessCommandes{
     private ArrayList<Commande> commandes;
-    private static int idCourant=-1;
+    private static int idCourant=1;
 
     public DAOCommandes(){
         commandes=new ArrayList<>();

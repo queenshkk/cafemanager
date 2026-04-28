@@ -25,7 +25,7 @@ public class JDialogProduit extends JDialog {
     private JPanel produitPanel2;
     private Produit produit;
 
-    public JDialogProduit(JFrameProduits parent, Produit p) {
+    public JDialogProduit(JFrame parent, Produit p) {
         super(parent, "Nouvel article...", true);
         setSize(400, 220);
         setDefaultCloseOperation(JDialog.DISPOSE_ON_CLOSE);

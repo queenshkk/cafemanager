@@ -5,8 +5,8 @@ import java.util.Map;
 
 public class MapAuthenticator extends Authenticator {
     final private Map<String, String> mapData = new HashMap<>();
-    public MapAuthenticator(String username, String password) {
-        mapData.put(username, password);
+    public MapAuthenticator() {
+        mapData.put("admin", "admin");
     }
 
     @Override protected boolean isLoginExists(String username) {

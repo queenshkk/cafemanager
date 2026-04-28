@@ -27,7 +27,7 @@ public class JDialogCommande extends JDialog {
 
     private Commande commande;
 
-    public JDialogCommande(JFrameCommandes parent, Commande c, ArrayList<Produit> produits) {
+    public JDialogCommande(JFrame parent, Commande c, ArrayList<Produit> produits) {
         super(parent, "Nouvelle commande...", true);
         setSize(650, 300);
         setDefaultCloseOperation(JDialog.DISPOSE_ON_CLOSE);
