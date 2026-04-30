@@ -1,14 +1,17 @@
 package MVC.model.dao;
 
 import MVC.model.DataAccessLayer;
+import MVC.model.entity.Commande;
 import MVC.model.entity.Produit;
-import MVC.model.entity.ProduitException;
 
 import java.util.ArrayList;
 
-public class DAOProduits implements DataAccessLayer {
+public class DAOCafe implements DataAccessLayer {
     private ArrayList<Produit> produits;
-    private static int idCourant=1;
+    private ArrayList<Commande> commandes;
+
+    private static int codeProduitCourant=1;
+    private static int numCommandeCourant=1;
 
     public DAOProduits(){
         produits=new ArrayList<>();
@@ -83,6 +86,7 @@ public class DAOProduits implements DataAccessLayer {
     @Override
     public ArrayList<Produit> getList(){
         ArrayList<Produit> copy=new ArrayList<>();
+
         for(Produit p:produits){
             copy.add(p.clone());
         }
@@ -113,3 +117,4 @@ public class DAOProduits implements DataAccessLayer {
         }
     }
 }
+*/
